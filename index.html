@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Odyssey - 3D Space Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="canvas-container"></div>
+    <div class="ui-overlay">
+        <h1 class="title" id="scene-title">SPACE ODYSSEY</h1>
+        <p class="subtitle" id="scene-subtitle">Explore the infinite cosmos</p>
+        
+        <!-- Space Scene Controls -->
+        <div class="controls" id="space-controls">
+            <button id="toggle-rotation">Pause Rotation</button>
+            <button id="add-spaceship">Add Spaceship</button>
+            <button id="highlight-ships">Highlight Ships</button>
+            <button id="switch-to-party" class="scene-switch">🎉 Go to Party</button>
+        </div>
+        <div id="ship-count" style="color: #00aaff; margin-top: 15px; font-size: 0.9rem;">Spaceships: 0</div>
+        
+        <!-- Party Scene Controls -->
+        <div class="controls" id="party-controls" style="display: none;">
+            <button id="switch-to-space" class="scene-switch">🚀 Back to Space</button>
+        </div>
+    </div>
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.158.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
+
